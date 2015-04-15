@@ -1,6 +1,7 @@
 #Операции в Emmet#
 Домашняя страница [emmet](http://emmet.io)
 
+###ID###
 `#` — создает атрибут id  
 ```
 div#element
@@ -8,6 +9,7 @@ div#element
 <div id="element"></div>
 ```
 
+###Class###
 `.` — создает атрибут class  
 ```
 div.element
