@@ -5,7 +5,6 @@
 ```
 div#element
 
-— Сделает
 <div id="element"></div>
 ```
 
