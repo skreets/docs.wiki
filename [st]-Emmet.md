@@ -15,12 +15,14 @@ div.element
 ###Атрибуты###
 ```
 td[title="Привет мир!" colspan=3]
+
 <td title="Привет мир!" colspan="3"></td>
 ```
 
 ###Дочерний элемент###
 ```
 ul>li
+
 <ul>
   <li></li>
 </ul>
