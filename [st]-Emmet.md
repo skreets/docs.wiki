@@ -40,8 +40,8 @@ div>p>span^p
   <p><span></span></p>
   <p></p>
 </div>
-
-
+```
+```
 div>p>span^^p
 
 <div>
@@ -70,8 +70,8 @@ ul>li.item$*3
   <li class="item2"></li>
   <li class="item3"></li>
 </ul>
-
-
+```
+```
 ul>li.item$$*3
 
 <ul>
@@ -79,8 +79,8 @@ ul>li.item$$*3
   <li class="item02"></li>
   <li class="item03"></li>
 </ul>
-
-
+```
+```
 ul>li.item$@3*5
 
 <ul>
@@ -90,8 +90,8 @@ ul>li.item$@3*5
   <li class="item6"></li>
   <li class="item7"></li>
 </ul>
-
-
+```
+```
 ul>li.item$@-3*5
 
 <ul>
@@ -108,18 +108,18 @@ ul>li.item$@-3*5
 a{Ссылка}
 
 <a href="">ССылка</a>
-
-
+```
+```
 a>{Ссылка}+b{тут}
 
 <a href="">Ссылка<b>тут</b></a>
-
-
+```
+```
 p>{Ссылка }+a{тут}+{ жми}
 
 <p>Ссылка <a href="">тут</a> жми</p>
-
-
+```
+```
 p{Ссылка }+a{тут}+{ жми}
 
 <p>Ссылка </p>
@@ -152,13 +152,13 @@ td[title="Привет мир!" colspan=3]
 input:text, input:t
 
 <input type="text" name="" id="">
-
-
+```
+```
 link:css
 
 <link rel="stylesheet" href="style.css">
-
-
+```
+```
 script:src
 
 <script src=""></script>
