@@ -5,33 +5,34 @@
 `git rm -r` - удаление папки
 
 ###Работа с ветками###
-`git checkout -b html origin/htm` - создаем ветку и копируем в нее то что есть на сервере  
+`git checkout ветка` - переключиться на ветку
 `git branch` - список веток  
-`git branch ветка`, `git checkout -b ветка` - новая ветка  
-`git branch -d ветка` - удалить ветку  
-`git push -u origin ветка` - пуш отдельной ветки
+`git branch ветка` - создать ветку
+`git checkout -b ветка` - создать ветку и переключиться на нее
+`git branch -d ветка` - удалить ветку
+`git push -u origin ветка` - пуш новой ветки на сервер (другим показать)
 
 ###Работа с коммитами###
 `git add .` - добавление файлов  
-`git add -p` - добавление по частям  
+`git add -p` - добавление по частям
 `git add path/to/файл` - добавляет один файл  
 `git reset path/to/файл` - если добавил, но передумал  
 `git show` - крайний коммит  
-`git commit -v` - ???  
-`git diff --cached` - ???  
-`git commit --amend` - позволяет править сообщение при коммите  (выйти `:wq`, `:q!`)  
-`git fetch` > `git checkout ветка` > `git stash` > `git reset --hard origin/ветка` > `git stash pop` > `git checkout master` - переместить коммит  
-`git revert` - создает новый коммит, который откатывает действие другого  
+`git commit -v` - создание коммита (-v показывает в редакторе все изменения, которые будут в коммите)
+`git diff --cached` - изменения в добавленных файлах
+`git commit --amend` - позволяет править сообщение при коммите (лучше не делать после пуша!!!)
+`git fetch` > `git checkout ветка` > `git stash` > `git reset --hard origin/ветка` > `git stash pop` > `git checkout master` - это я хз что такое :)
+`git revert номер_коммита` - создает новый коммит, который откатывает действие другого  
 `git reset HEAD~1` - убирает последний коммит из истории, все изменения возвращает в рабочий каталог  
 `git log --all --decorate --graph` - вывод графика коммитов  
 `git log --all --decorate --graph --oneline` - вывод коммитов в одну линию  
 
 ###Мержи###
-`git merge` - мерж  
-`git merge --ff-only коммит` - мерж отдельного коммита  
-`git merge --no-ff` - ???
+`git merge ветка` - мерж, надо вызывать оттуда КУДА сливаешь. "ветка" -- это ветка, ОТКУДА сливаешь. 
+`git merge --ff-only коммит` - это мерджит только если
+`git merge --no-ff` -
 
 ###Пуш###
-`git reset --hard b3e55e`, `git push --force` - удаление пуша 1  
+`git reset --hard b3e55e`, `git push --force` - удаление пуша 1 (лучше так не делать), вообще push --force не надо.
 `git ftp push -s` - FTP выкатка
 ``
