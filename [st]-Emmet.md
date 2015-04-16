@@ -163,5 +163,3 @@ script:src
 
 <script src=""></script>
 ```
-
-##Синтаксис `CSS`##
