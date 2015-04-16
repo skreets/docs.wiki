@@ -5,7 +5,7 @@
 `git rm -r` - удаление папки
 
 ###Работа с ветками###
-`git checkout -b html origin/htm` - создаем ветку и копируем в нее то что есть на сервере в ветке  
+`git checkout -b html origin/htm` - создаем ветку и копируем в нее то что есть на сервере  
 `git branch` - список веток  
 `git branch ветка`, `git checkout -b ветка` - новая ветка  
 `git branch -d ветка` - удалить ветку  
