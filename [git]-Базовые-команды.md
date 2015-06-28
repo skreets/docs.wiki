@@ -34,3 +34,6 @@
 ###Пуш###
 `git reset --hard b3e55e`, `git push --force` - удаление пуша (лучше так не делать), вообще push --force не надо  
 `git ftp push -s` - FTP выкатка
+
+###Bower###
+`bower install` - обновить плагины
