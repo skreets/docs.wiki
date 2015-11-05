@@ -1,19 +1,19 @@
 ###Установка###
 [http://git-scm.com/downloads](http://git-scm.com/downloads) - установка `git`  
-`git --version` - узнать версию пакета
+`git --version` - узнать версию пакета  
 
 ###Конфиги###
 `git config --global user.name` - указать имя пользователя  
 `git config --global user.email` - указать почту пользователя  
 `git config user.name` - узнать имя пользователя  
-`git config user.email` - узнать почту пользователя
+`git config user.email` - узнать почту пользователя  
 
 ###Работа с репозиторием###
-`git init` - создание репы (в папке)
+`git init` - создание репы (в папке)  
 `git clone` - клонирование репы  
 `git rm файл` - удаление файла  
-`git rm -r` - удаление папки
-`git push --force origin gh-pages` - страница смотрит на *master*
+`git rm -r` - удаление папки  
+`git push --force origin gh-pages` - страница смотрит на *master*  
 
 ###Работа с ветками###
 `git checkout ветка` - переключиться на ветку  
@@ -22,10 +22,10 @@
 `git checkout -b ветка` - создать ветку и переключиться на нее  
 `git branch -d ветка` - удалить ветку  
 `git checkout -b test origin/test` - создать у себя ветку и слить в нее ветку сервера  
-`git push -u origin ветка` - пуш новой ветки на сервер (другим показать)
+`git push -u origin ветка` - пуш новой ветки на сервер (другим показать)  
 
 ###Работа с коммитами###
-`git add file_name.html` - добавление файла
+`git add file_name.html` - добавление файла  
 `git add .` - добавление всех файлов  
 `git add -p` - добавление по частям  
 `git add path/to/файл` - добавляет один файл  
@@ -44,11 +44,11 @@
 
 ###Мержи###
 `git merge ветка` - мерж, надо вызывать оттуда КУДА сливаешь. "ветка" -- это ветка, ОТКУДА сливаешь  
-`git merge --ff-only коммит` - это мерджит только если
+`git merge --ff-only коммит` - это мерджит только если  
 
 ###Пуш###
 `git reset --hard b3e55e`, `git push --force` - удаление пуша (лучше так не делать), вообще push --force не надо  
-`git ftp push -s` - FTP выкатка
+`git ftp push -s` - FTP выкатка  
 
 ###Bower###
 `bower install` - обновить плагины
