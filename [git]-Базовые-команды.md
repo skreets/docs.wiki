@@ -1,5 +1,15 @@
+###Установка###
+[http://git-scm.com/downloads](http://git-scm.com/downloads) - установка `git`
+`git --version` - узнать версию пакета
+
+###Конфиги###
+`git config --global user.name` - указать имя пользователя
+`git config --global user.email` - указать почту пользователя
+`git config user.name` - узнать имя пользователя
+`git config user.email` - узнать почту пользователя
+
 ###Работа с репозиторием###
-`git init` - создание репы  
+`git init` - создание репы (в папке)
 `git clone` - клонирование репы  
 `git rm файл` - удаление файла  
 `git rm -r` - удаление папки
@@ -15,7 +25,8 @@
 `git push -u origin ветка` - пуш новой ветки на сервер (другим показать)
 
 ###Работа с коммитами###
-`git add .` - добавление файлов  
+`git add file_name.html` - добавление файла
+`git add .` - добавление всех файлов  
 `git add -p` - добавление по частям  
 `git add path/to/файл` - добавляет один файл  
 `git show` - показать крайний коммит  
