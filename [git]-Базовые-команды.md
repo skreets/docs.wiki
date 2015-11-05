@@ -1,5 +1,6 @@
 ###Установка###
 [http://git-scm.com/downloads](http://git-scm.com/downloads) - установка `git`  
+[https://github.com/cmderdev/cmder](cmder) - консоль для Windows
 `git --version` - узнать версию пакета  
 
 ###Конфиги###
