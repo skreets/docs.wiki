@@ -1,5 +1,5 @@
 ###Установка###
-[http://git-scm.com/downloads](http://git-scm.com/downloads) - установка `git`
+[http://git-scm.com/downloads](http://git-scm.com/downloads) - установка `git`  
 `git --version` - узнать версию пакета
 
 ###Конфиги###
