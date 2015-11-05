@@ -1,7 +1,11 @@
 ###Установка###
 [http://git-scm.com/downloads](http://git-scm.com/downloads) - установка `git`  
-[https://github.com/cmderdev/cmder](cmder) - консоль для Windows
 `git --version` - узнать версию пакета  
+[https://github.com/cmderdev/cmder](cmder) - консоль для Windows
+
+###Свой редактор###
+` ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" ` - шаг первый  
+` git config --global core.editor "subl -n -w" ` - шаг второй  
 
 ###Конфиги###
 `git config --global user.name` - указать имя пользователя  
