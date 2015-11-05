@@ -3,9 +3,9 @@
 `git --version` - узнать версию пакета
 
 ###Конфиги###
-`git config --global user.name` - указать имя пользователя
-`git config --global user.email` - указать почту пользователя
-`git config user.name` - узнать имя пользователя
+`git config --global user.name` - указать имя пользователя  
+`git config --global user.email` - указать почту пользователя  
+`git config user.name` - узнать имя пользователя  
 `git config user.email` - узнать почту пользователя
 
 ###Работа с репозиторием###
