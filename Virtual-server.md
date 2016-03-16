@@ -1,5 +1,5 @@
 ## Vagrant
-`vagrant up` - запуск
+`vagrant up` - запуск  
 `vagrant halt` - остановка
 
 ## Dosker
