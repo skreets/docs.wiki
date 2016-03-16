@@ -55,5 +55,28 @@
 `git reset --hard b3e55e`, `git push --force` - удаление пуша (лучше так не делать), вообще push --force не надо  
 `git ftp push -s` - FTP выкатка  
 
+
+###Раскраска###
+`git config --global -e` - открываем конфиг  
+```
+[color]
+   branch = auto
+   diff = auto
+   status = auto
+[color "branch"]
+   current = yellow reverse
+   local = yellow
+   remote = green
+[color "diff"]
+   meta = yellow bold
+   frag = magenta bold
+   old = red bold
+   new = green bold
+[color "status"]
+   added = yellow
+   changed = green
+   untracked = cyan
+```
+
 ###Bower###
 `bower install` - обновить плагины
