@@ -13,6 +13,6 @@
 `docker-machine stop default` - остановка докера
 
 ### Дополнение
-`docker pull unkulunkulu/skycenter.aero` - слить оразы  
+`docker pull unkulunkulu/skycenter.aero` - слить образы  
 `docker-compose rm -v` - удаление контейнеров  
 `docker-machine regenerate-certs default` - проверка сертификата
