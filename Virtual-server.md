@@ -2,7 +2,7 @@
 `vagrant up` - запуск  
 `vagrant halt` - остановка
 
-## Dosker
+## Docker
 
 ### Старт
 `docker-machine start default` - старт докера  
