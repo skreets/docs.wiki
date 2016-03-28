@@ -1,6 +1,7 @@
 ## Vagrant
 `vagrant up` - запуск  
-`vagrant halt` - остановка
+`vagrant halt` - остановка  
+ `vagrant destroy` - убить виртуалку
 
 ## Docker
 
