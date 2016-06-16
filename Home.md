@@ -7,6 +7,9 @@
 ####Virtual serve####
 [Vagrant & Docker](https://github.com/skreets/docs/wiki/Virtual-server)
 
+####SSH####
+[Подробнее](https://github.com/skreets/docs/wiki/SSH)
+
 ####Sublime Text####
 [Emmet](https://github.com/skreets/docs/wiki/%5Bst%5D-Emmet)
 
