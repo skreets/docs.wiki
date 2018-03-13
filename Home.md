@@ -7,6 +7,9 @@
 #### Bower  
 [Регистрация пакетов](https://github.com/skreets/docs/wiki/%5Bbower%5D-Регисрация-пакета)
 
+### Ruby on rails
+[Команды](#)
+
 #### Virtual serve  
 [Vagrant & Docker](https://github.com/skreets/docs/wiki/Virtual-server)
 
