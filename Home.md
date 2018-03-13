@@ -1,14 +1,14 @@
 #### Git  
 [Базовые команды](https://github.com/skreets/docs/wiki/%5Bgit%5D-%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B)
 
-### Yarn
+#### Yarn
 [Команды](https://github.com/skreets/docs/wiki/%5Byarn%5D---команды)
 
 #### Bower  
 [Регистрация пакетов](https://github.com/skreets/docs/wiki/%5Bbower%5D-Регисрация-пакета)
 
-### Ruby on rails
-[Команды](#)
+#### Ruby on rails
+[Команды](https://github.com/skreets/docs/wiki/%5Bror%5D-команды)
 
 #### Virtual serve  
 [Vagrant & Docker](https://github.com/skreets/docs/wiki/Virtual-server)
