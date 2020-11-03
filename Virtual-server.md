@@ -10,7 +10,7 @@
 `eval "$(docker-machine env default)"` - вход в окружение  
 `docker ps` - проверка правильности работы клиента  
 `docker-compose up --no-recreate` - запуск машины  
-`192.168.99.100:5000` - веб вход  
+`192.168.99.100:3000` - веб вход  
 `docker-machine stop default` - остановка докера
 
 ### Дополнение
